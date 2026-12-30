@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cluck Fighter — Playable Demo on itch.io | Cylindrical Duck Games</title>
+    <meta name="description" content="Cluck Fighter blends 2D pixel-art arcade fighting with deep sports-league management and genetic chicken breeding. Play the 5-round demo on itch.io!">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/x-icon" href="Logo/favicon.ico">
+</head>
+<body>
+    <header>
+        <div class="header-inner">
+            <a href="index.html" class="brand-link">
+                <img src="Logo/cylindircal-duck-logo.png" alt="Cylindrical Duck Games Logo" class="logo">
+                <div class="brand-text">
+                    <h1>CLUCK FIGHTER</h1>
+                    <p class="header-subtitle">2D Pixel-Art Arcade Fighting &amp; League Management Sim</p>
+                </div>
+            </a>
+            <nav aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="games.html">GAMES</a></li>
+                    <li><a href="TLM.html">THE LAST MULLU</a></li>
+                    <li><a href="yarnball.html">YARNBALL</a></li>
+                    <li><a href="cluck-fighter.html" class="active-header">CLUCK FIGHTER</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="detail-hero">
+            <div class="detail-hero-inner">
+                <div class="detail-hero-media">
+                    <img src="images/cluck-fighter/arena-fight.jpg" alt="Cluck Fighter arena fight between Zaps and Iron Scratch">
+                </div>
+                <div class="detail-hero-copy">
+                    <span class="status-badge badge-demo">5-Round Demo Live on itch.io</span>
+                    <h2>Monster Rancher &amp; Football Manager Meets 2D Brawling</h2>
+                    <p><strong>Cluck Fighter</strong> combines punchy side-view arcade combat with deep sports-league management in a vibrant pixel-art barnyard world. Draft from 16 unique breeds, fight manually or spectate at 3x speed, hatch custom hybrid-colored champions, and climb from the National League to the Premier League.</p>
+                    <div class="stat-strip">
+                        <div class="stat-pill">
+                            <strong>16 Breeds</strong>
+                            <span>+ Genetic hybrid colors</span>
+                        </div>
+                        <div class="stat-pill">
+                            <strong>5 Leagues</strong>
+                            <span>Promotion &amp; 16-Bird Cups</span>
+                        </div>
+                        <div class="stat-pill">
+                            <strong>3 Fight Modes</strong>
+                            <span>Manual, 3x Watch &amp; Sim</span>
+                        </div>
+                    </div>
+                    <div class="btn-row">
+                        <a href="https://cylindricalduck.itch.io/cluck-fighter" target="_blank" rel="noopener noreferrer" class="btn btn-itch">Play 5-Round Demo on itch.io</a>
+                        <a href="games.html" class="btn btn-secondary">&larr; All Games</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="container">
+            <div class="toggle-button">
+                <button id="combatBtn" class="active" type="button">Combat &amp; Gameplay</button>
+                <button id="managementBtn" type="button">Breeding, Leagues &amp; Meta</button>
+            </div>
+
+            <div id="combat" class="cards active">
+                <article class="card">
+                    <img src="images/cluck-fighter/manual-combat.jpg" alt="Cluck Fighter manual combat HUD with stamina and guard meters">
+                    <div class="card-content">
+                        <h3 class="card-title">Dynamic Manual Combat &amp; Parries</h3>
+                        <p class="card-text">Take direct control with 3-hit light combos, aerial dive kicks, crouching sweeps, guard-breaking heavies, i-frame dashes, and tight-timed <strong>Parries</strong> that reflect elemental projectiles straight back at your opponent. Adaptive AI telegraphs heavies and punishes button mashing.</p>
+                    </div>
+                </article>
+                <article class="card">
+                    <img src="images/cluck-fighter/arena-fight.jpg" alt="Cluck Fighter AI spectator mode with elemental traits">
+                    <div class="card-content">
+                        <h3 class="card-title">Play Your Way: Manual, 3x Watch, or Sim</h3>
+                        <p class="card-text">Switch freely before every bout between full Manual Fighting (with keyboard/mouse or full gamepad support), 1x–3x AI Spectator Watch mode, or Instant Simulate with play-by-play highlights—all driven by 3 Classes, 6 Elements, and Vampire/Revenge/Shield traits.</p>
+                    </div>
+                </article>
+                <article class="card">
+                    <img src="images/cluck-fighter/coop-hub.jpg" alt="Cluck Fighter Coop Hub showing 5-bird roster and next opponent">
+                    <div class="card-content">
+                        <h3 class="card-title">Barnyard Hurdle Sprint &amp; Coop Hub</h3>
+                        <p class="card-text">Manage your 5-bird coop from a crisp wood-and-parchment hub, scout upcoming league rivals, and run a 22-second side-scrolling <strong>Barnyard Hurdle Sprint</strong> warm-up before each bout to earn bonus XP and recover HP.</p>
+                    </div>
+                </article>
+            </div>
+
+            <div id="management" class="cards">
+                <article class="card">
+                    <img src="images/cluck-fighter/coop-hub.jpg" alt="Cluck Fighter roster featuring custom bred hybrid chicken Newbie Two">
+                    <div class="card-content">
+                        <h3 class="card-title">Genetic Breeding &amp; Hybrid Pixel Palettes</h3>
+                        <p class="card-text">Breed your top fighters to pass down upgrades with an 8–18% Hybrid Vigor stat boost. A custom 2D pixel palette-swap shader blends both parents' feather colors into one-of-a-kind multi-generation hybrid fighters rendered live in combat and portraits.</p>
+                    </div>
+                </article>
+                <article class="card">
+                    <img src="images/cluck-fighter/bookie.jpg" alt="Cluck Fighter Day 15 League Bookie screen with American odds">
+                    <div class="card-content">
+                        <h3 class="card-title">5-Tier League Pyramid, Cups &amp; Bookie</h3>
+                        <p class="card-text">Battle across 20-round seasons with promotion and relegation from the National League up to the Premier League, enter high-stakes 16-Bird Knockout Cups, wager on daily AI bouts at the League Bookie, or risk fast cash with the Loan Shark.</p>
+                    </div>
+                </article>
+                <article class="card">
+                    <img src="images/cluck-fighter/market.jpg" alt="Cluck Fighter Free Agency Market and Apothecary">
+                    <div class="card-content">
+                        <h3 class="card-title">Free Agency, Armory &amp; Hall of Fame</h3>
+                        <p class="card-text">Scout and sign free agents from 16 distinct breeds, stock up on apothecary tonics, equip 6 tiers of combat gear, and retire veteran champions into the <strong>Hall of Fame</strong> to unlock permanent stacking Coach Perks for future generations.</p>
+                    </div>
+                </article>
+            </div>
+
+            <div class="cta-box">
+                <div>
+                    <h3>Step Into the Barnyard Arena</h3>
+                    <p>Play the free 5-round browser demo of Cluck Fighter live on itch.io—complete with manual combat, AI watch mode, breeding, and full controller support.</p>
+                </div>
+                <a href="https://cylindricalduck.itch.io/cluck-fighter" target="_blank" rel="noopener noreferrer" class="btn btn-itch">Play Demo on itch.io &rarr;</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-inner">
+            <p>&copy; 2026 Cylindrical Duck Games &bull; Bozeman, MT</p>
+            <div class="footer-links">
+                <a href="https://store.steampowered.com/app/3825420/The_Last_Mullu/" target="_blank" rel="noopener noreferrer">Steam</a>
+                <a href="https://cylindricalduck.itch.io/" target="_blank" rel="noopener noreferrer">itch.io</a>
+                <a href="mailto:bob@cylindrical-duck.com">bob@cylindrical-duck.com</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const combatBtn = document.getElementById('combatBtn');
+        const managementBtn = document.getElementById('managementBtn');
+        const combatPanel = document.getElementById('combat');
+        const managementPanel = document.getElementById('management');
+
+        combatBtn.addEventListener('click', function () {
+            combatPanel.classList.add('active');
+            managementPanel.classList.remove('active');
+            combatBtn.classList.add('active');
+            managementBtn.classList.remove('active');
+        });
+
+        managementBtn.addEventListener('click', function () {
+            combatPanel.classList.remove('active');
+            managementPanel.classList.add('active');
+            managementBtn.classList.add('active');
+            combatBtn.classList.remove('active');
+        });
+    </script>
+</body>
+</html>

@@ -3,43 +3,167 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cylindrical Duck</title>
+    <title>Games — Cylindrical Duck Games</title>
+    <meta name="description" content="Explore all games from Cylindrical Duck Games: The Last Mullu (live on Steam), YarnBall, Cluck Fighter, and Huckleberry Ridge.">
     <link rel="stylesheet" href="styles.css">
-    <link rel="icon" type="image/x-icon" href="/Logo/favicon.ico?">
+    <link rel="icon" type="image/x-icon" href="Logo/favicon.ico">
 </head>
 <body>
     <header>
-        <img src="Logo/cylindircal-duck-logo.png" alt="Logo" class="logo">
-        <h1>GAMES</h1>
-        <nav>
-             <ul>
-                <li><a href="index.html">HOME</a></li>
-                <li><a href="games.html" class = "active-header">GAMES</a></li>
-            </ul>
-        </nav>
+        <div class="header-inner">
+            <a href="index.html" class="brand-link">
+                <img src="Logo/cylindircal-duck-logo.png" alt="Cylindrical Duck Games Logo" class="logo">
+                <div class="brand-text">
+                    <h1>GAMES</h1>
+                    <p class="header-subtitle">Cylindrical Duck Games Catalog</p>
+                </div>
+            </a>
+            <nav aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="games.html" class="active-header">GAMES</a></li>
+                    <li><a href="TLM.html">THE LAST MULLU</a></li>
+                    <li><a href="yarnball.html">YARNBALL</a></li>
+                    <li><a href="cluck-fighter.html">CLUCK FIGHTER</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
-    <section class="games">
-        <div class="game">
-            <img src="TLA2-screenshot.png">
-            <div class="game-description">
-                <h2>The Last Mullu</h2>
-                <p>A tower building and RPG combination. You're the last of your people. The last Mullu alive. You're backed up against the mountains and you need to fight for survival against the evil invaders. Use your companions for help, build towers, and duel hand-to-hand. Do anything you can to persevere.</p>
-                <a href = "TLM.html" class = "games-button">Learn More</a>
-            </div>
-            
+
+    <div class="steam-banner">
+        <div class="steam-banner-inner">
+            <span><span class="live-dot" aria-hidden="true"></span><strong>THE LAST MULLU IS LIVE ON STEAM!</strong></span>
+            <a href="https://store.steampowered.com/app/3825420/The_Last_Mullu/" target="_blank" rel="noopener noreferrer">View on Steam Store &rarr;</a>
         </div>
-        <div class="game">
-            <img src="hbr-screenshot.png">
-            <div class="game-description">
-                <h2>Huckleberry Ridge</h2>
-                <p>Explore yellowstone, avoid the many dangers, and collect huckleberries as you go. Don't worry, you'll have Smokey the Bear to guide you along the way in this 2D pixel art platformer. To be released on itch.io soon.</p>
-                <a href ="https://cylindricalduck.itch.io/huckleberry-ridge" target="_blank" class ="games-button">Play</a>
-            </div>
+    </div>
+
+    <main class="container">
+        <div class="section-header">
+            <h2>PLAY OUR GAMES</h2>
+            <p>From our full Steam release to our latest playable web demos on itch.io—jump right in.</p>
         </div>
-    </section>
+
+        <section class="games-list">
+            <!-- 1. The Last Mullu -->
+            <article class="game-row featured-steam">
+                <div class="game-row-media">
+                    <img src="TLA2-screenshot.png" alt="The Last Mullu in-game screenshot">
+                </div>
+                <div class="game-row-body">
+                    <div class="game-row-top">
+                        <h2>The Last Mullu</h2>
+                        <span class="status-badge badge-steam"><span class="live-dot" aria-hidden="true"></span>Live on Steam</span>
+                    </div>
+                    <div class="tag-list">
+                        <span class="tag">2D Pixel Art</span>
+                        <span class="tag">Tower Building</span>
+                        <span class="tag">Roguelike RPG</span>
+                        <span class="tag">PC (Steam)</span>
+                    </div>
+                    <p>A tower-building and roguelike RPG hybrid. You're the last of your people—the last Mullu alive. Backed up against the Andes-inspired mountains, build custom defenses, enlist loyal companions, upgrade your warrior, and duel waves of invaders hand-to-hand.</p>
+                    <ul class="game-highlights">
+                        <li>9 grid-based tower types covering attack, resource generation, and healing</li>
+                        <li>Selectable companions with unique stat boosts and abilities</li>
+                        <li>Randomized enemy waves, hand-to-hand combat, and progressive silver upgrades</li>
+                    </ul>
+                    <div class="btn-row">
+                        <a href="https://store.steampowered.com/app/3825420/The_Last_Mullu/" target="_blank" rel="noopener noreferrer" class="btn btn-steam">Play on Steam</a>
+                        <a href="TLM.html" class="btn btn-secondary">Features &amp; Details</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 2. YarnBall -->
+            <article class="game-row">
+                <div class="game-row-media">
+                    <img src="images/yarnball/podium.png" alt="YarnBall knitted-wool characters on podium">
+                </div>
+                <div class="game-row-body">
+                    <div class="game-row-top">
+                        <h2>YarnBall</h2>
+                        <span class="status-badge badge-demo">Playable Demo on itch.io</span>
+                    </div>
+                    <div class="tag-list">
+                        <span class="tag">3D Wool-Craft</span>
+                        <span class="tag">Arcade Soccer</span>
+                        <span class="tag">1–3P Local Co-Op</span>
+                        <span class="tag">PC &amp; Console Planned</span>
+                    </div>
+                    <p>FIFA &amp; Mario Strikers meets Tron light-cycles—played with an unspooling ball of yarn inside a handcrafted knitted-wool 3D world. Dribble to lay down physical yarn walls that trip chasing defenders, close a loop to trigger a Knit Trap, and unleash curved shots, chips, fake shots, and volleys.</p>
+                    <ul class="game-highlights">
+                        <li>24-city World Tour across the Realm of Yarnia (3-city demo playable now!)</li>
+                        <li>25+ quirky procedural Aces—from a French Bulldog and Penguin to an Octopus and Toaster</li>
+                        <li>Dynamic Sunny, Rainy, and Snowy pitches, plus 1–3P Local Co-Op and 8-Team Knockout Cups</li>
+                    </ul>
+                    <div class="btn-row">
+                        <a href="https://cylindricalduck.itch.io/yarnball-demo?password=yarn-ball-demo-1227" target="_blank" rel="noopener noreferrer" class="btn btn-itch">Play Demo on itch.io</a>
+                        <a href="yarnball.html" class="btn btn-secondary">Features &amp; Screenshots</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 3. Cluck Fighter -->
+            <article class="game-row">
+                <div class="game-row-media">
+                    <img src="images/cluck-fighter/arena-fight.jpg" alt="Cluck Fighter barnyard arena fight screenshot">
+                </div>
+                <div class="game-row-body">
+                    <div class="game-row-top">
+                        <h2>Cluck Fighter</h2>
+                        <span class="status-badge badge-demo">5-Round Demo on itch.io</span>
+                    </div>
+                    <div class="tag-list">
+                        <span class="tag">2D Pixel Art</span>
+                        <span class="tag">Arcade Fighter</span>
+                        <span class="tag">Sports League Sim</span>
+                        <span class="tag">Full Controller Support</span>
+                    </div>
+                    <p>Monster Rancher &amp; Football Manager meets 2D arcade fighting in a vibrant pixel-art barnyard world. Draft, train, and breed your 5-bird roster from the National League all the way to the Premier League.</p>
+                    <ul class="game-highlights">
+                        <li>Play your way: Manual arcade brawling (combos, dashes &amp; parries), 3x AI Watch, or Instant Sim</li>
+                        <li>16 unique breeds, 6 elemental projectiles, and a genetic palette-swap breeding system</li>
+                        <li>5 promotion/relegation league tiers, 16-bird Knockout Cups, League Bookie, and Hurdle Sprint warm-ups</li>
+                    </ul>
+                    <div class="btn-row">
+                        <a href="https://cylindricalduck.itch.io/cluck-fighter" target="_blank" rel="noopener noreferrer" class="btn btn-itch">Play Demo on itch.io</a>
+                        <a href="cluck-fighter.html" class="btn btn-secondary">Features &amp; Screenshots</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 4. Huckleberry Ridge -->
+            <article class="game-row">
+                <div class="game-row-media">
+                    <img src="hbr-screenshot.png" alt="Huckleberry Ridge title screen">
+                </div>
+                <div class="game-row-body">
+                    <div class="game-row-top">
+                        <h2>Huckleberry Ridge</h2>
+                        <span class="status-badge badge-itch">Live on itch.io</span>
+                    </div>
+                    <div class="tag-list">
+                        <span class="tag">2D Pixel Art</span>
+                        <span class="tag">Platformer</span>
+                        <span class="tag">Yellowstone</span>
+                    </div>
+                    <p>Explore Yellowstone, avoid the many dangers of the backcountry, and collect huckleberries as you go. Don't worry—you'll have Smokey the Bear to guide you along the way in this charming 2D pixel-art platformer.</p>
+                    <div class="btn-row">
+                        <a href="https://cylindricalduck.itch.io/huckleberry-ridge" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Play on itch.io</a>
+                    </div>
+                </div>
+            </article>
+        </section>
+    </main>
+
     <footer>
-        <p>&copy; 2025 Cylindrical Duck Games</p>
-        <a href='mailto:bob@cylindrical-duck.com'>bob@cylindrical-duck.com</a>
+        <div class="footer-inner">
+            <p>&copy; 2026 Cylindrical Duck Games &bull; Bozeman, MT</p>
+            <div class="footer-links">
+                <a href="https://store.steampowered.com/app/3825420/The_Last_Mullu/" target="_blank" rel="noopener noreferrer">Steam</a>
+                <a href="https://cylindricalduck.itch.io/" target="_blank" rel="noopener noreferrer">itch.io</a>
+                <a href="mailto:bob@cylindrical-duck.com">bob@cylindrical-duck.com</a>
+            </div>
+        </div>
     </footer>
 </body>
 </html>
