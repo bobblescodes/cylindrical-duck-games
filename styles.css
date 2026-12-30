@@ -342,6 +342,10 @@ nav ul li a:hover {
     max-width: calc(100% - 40px);
 }
 
+.hero-media-caption.yarnball-accent {
+    border-left-color: var(--itch-coral);
+}
+
 .hero-media-caption strong {
     display: block;
     font-size: 1rem;
@@ -466,6 +470,11 @@ nav ul li a:hover {
 
 .showcase-card.featured-steam {
     border: 2px solid rgba(102, 192, 244, 0.7);
+}
+
+.showcase-card.featured-yarnball {
+    border: 2px solid rgba(250, 92, 92, 0.75);
+    box-shadow: 0 12px 32px rgba(250, 92, 92, 0.14);
 }
 
 .showcase-thumb {
@@ -597,6 +606,11 @@ nav ul li a:hover {
 .game-row.featured-steam {
     border: 2px solid rgba(102, 192, 244, 0.75);
     box-shadow: 0 12px 32px rgba(27, 40, 56, 0.14);
+}
+
+.game-row.featured-yarnball {
+    border: 2px solid rgba(250, 92, 92, 0.78);
+    box-shadow: 0 12px 32px rgba(250, 92, 92, 0.15);
 }
 
 .game-row-media {
