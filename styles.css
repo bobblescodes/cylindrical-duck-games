@@ -67,24 +67,25 @@ header {
 }
 
 .header-inner {
-    max-width: 1200px;
+    max-width: 1220px;
     margin: 0 auto;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 20px;
+    gap: 16px;
 }
 
 .brand-link {
     display: flex;
     align-items: center;
-    gap: 16px;
+    gap: 14px;
     text-decoration: none;
     color: #ffffff;
+    flex-shrink: 0;
 }
 
 .logo {
-    height: 82px;
+    height: 74px;
     width: auto;
     image-rendering: pixelated;
     border-radius: 50%;
@@ -98,14 +99,15 @@ header {
 
 header h1 {
     margin: 0;
-    font-size: clamp(1.35rem, 2.5vw, 2.15rem);
+    font-size: clamp(1.2rem, 2vw, 1.8rem);
     line-height: 1.1;
     text-shadow: 0 2px 6px rgba(19, 37, 51, 0.25);
+    white-space: nowrap;
 }
 
 .header-subtitle {
     margin: 4px 0 0;
-    font-size: 0.92rem;
+    font-size: 0.88rem;
     opacity: 0.92;
 }
 
@@ -116,8 +118,8 @@ nav ul {
     margin: 0;
     display: flex;
     align-items: center;
-    gap: 10px;
-    flex-wrap: wrap;
+    gap: 6px;
+    flex-wrap: nowrap;
 }
 
 nav ul li {
@@ -128,9 +130,10 @@ nav ul li a {
     font-family: BARABARA-FONT, sans-serif;
     color: #ffffff;
     text-decoration: none;
-    padding: 8px 16px;
+    padding: 7px 13px;
     border-radius: var(--radius-pill);
-    font-size: 1.18rem;
+    font-size: 1.02rem;
+    white-space: nowrap;
     transition: background-color 0.2s ease, transform 0.2s ease;
     display: inline-block;
 }
@@ -309,61 +312,65 @@ nav ul li a:hover {
 /* Home Hero Section */
 .hero {
     display: grid;
-    grid-template-columns: 1.08fr 1fr;
-    min-height: 540px;
+    grid-template-columns: 1.18fr 1fr;
+    align-items: center;
+    gap: 36px;
+    max-width: 1240px;
+    margin: 28px auto 8px;
+    padding: 28px 28px;
     background: #ffffff;
-    border-bottom: 1px solid var(--border-soft);
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--border-soft);
+    box-shadow: var(--shadow-card);
     overflow: hidden;
+    position: relative;
 }
 
 .hero-media {
     position: relative;
+    z-index: 2;
     background: #132533;
-    min-height: 360px;
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    box-shadow: 0 10px 26px rgba(19, 37, 51, 0.16);
+    border: 1px solid rgba(19, 37, 51, 0.14);
 }
 
 .hero-media img {
     width: 100%;
-    height: 100%;
-    object-fit: cover;
+    height: auto;
     display: block;
 }
 
 .hero-media-caption {
-    position: absolute;
-    left: 20px;
-    bottom: 20px;
-    background: rgba(19, 37, 51, 0.84);
-    backdrop-filter: blur(6px);
+    background: #132533;
     color: #ffffff;
-    padding: 10px 16px;
-    border-radius: var(--radius-md);
-    border-left: 4px solid var(--steam-accent);
-    max-width: calc(100% - 40px);
+    padding: 12px 16px;
+    border-top: 3px solid var(--steam-accent);
 }
 
 .hero-media-caption.yarnball-accent {
-    border-left-color: var(--itch-coral);
+    border-top-color: var(--itch-coral);
 }
 
 .hero-media-caption strong {
     display: block;
-    font-size: 1rem;
+    font-size: 0.98rem;
 }
 
 .hero-media-caption span {
-    font-size: 0.86rem;
+    font-size: 0.85rem;
     opacity: 0.88;
 }
 
 .hero-text {
-    padding: 44px clamp(24px, 4vw, 56px);
+    padding: 12px 8px;
     display: flex;
     flex-direction: column;
     justify-content: center;
-    background: #ffffff;
+    background: transparent;
     position: relative;
-    overflow: hidden;
+    overflow: visible;
     text-align: left;
 }
 
@@ -616,14 +623,18 @@ nav ul li a:hover {
 .game-row-media {
     position: relative;
     background: #132533;
-    min-height: 270px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 18px;
 }
 
 .game-row-media img {
     width: 100%;
-    height: 100%;
-    object-fit: cover;
+    height: auto;
     display: block;
+    border-radius: 10px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.28);
 }
 
 .game-row-body {
@@ -782,7 +793,7 @@ nav ul li a:hover {
 
 .card {
     display: grid;
-    grid-template-columns: 380px 1fr;
+    grid-template-columns: 400px 1fr;
     align-items: center;
     background: #ffffff;
     border-radius: var(--radius-lg);
@@ -793,10 +804,7 @@ nav ul li a:hover {
 
 .card img {
     width: 100%;
-    height: 100%;
-    min-height: 230px;
-    max-height: 280px;
-    object-fit: cover;
+    height: auto;
     display: block;
     background: #132533;
 }
@@ -894,12 +902,30 @@ footer a:hover {
 }
 
 /* Responsive */
+@media (max-width: 1060px) {
+    .header-inner {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
 @media (max-width: 960px) {
     .hero,
     .about-grid,
     .detail-hero-inner,
     .game-row {
         grid-template-columns: 1fr;
+    }
+
+    .hero {
+        margin: 20px 16px 4px;
+        padding: 20px;
+        gap: 24px;
     }
 
     .showcase-grid {
